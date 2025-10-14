@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/shopmart/static/css/main.e7e3b836.css",
-    "main.js": "/shopmart/static/js/main.83633b66.js",
+    "main.js": "/shopmart/static/js/main.15c49340.js",
     "static/css/432.0c78a6e5.chunk.css": "/shopmart/static/css/432.0c78a6e5.chunk.css",
     "static/js/432.cc64d0b8.chunk.js": "/shopmart/static/js/432.cc64d0b8.chunk.js",
     "static/css/648.28ebc7c8.chunk.css": "/shopmart/static/css/648.28ebc7c8.chunk.css",
@@ -44,9 +44,9 @@
     "static/media/slick.ttf": "/shopmart/static/media/slick.c94f7671dcc99dce43e2.ttf",
     "static/media/slick.woff": "/shopmart/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/shopmart/index.html",
-    "static/media/logo.svg": "/shopmart/static/media/logo.088b095a571f4d04c71cba6133eecd6e.svg",
+    "static/media/logo.svg": "/shopmart/static/media/logo.6a415c296b11a049f9e558a9d2756c65.svg",
     "main.e7e3b836.css.map": "/shopmart/static/css/main.e7e3b836.css.map",
-    "main.83633b66.js.map": "/shopmart/static/js/main.83633b66.js.map",
+    "main.15c49340.js.map": "/shopmart/static/js/main.15c49340.js.map",
     "432.0c78a6e5.chunk.css.map": "/shopmart/static/css/432.0c78a6e5.chunk.css.map",
     "432.cc64d0b8.chunk.js.map": "/shopmart/static/js/432.cc64d0b8.chunk.js.map",
     "648.28ebc7c8.chunk.css.map": "/shopmart/static/css/648.28ebc7c8.chunk.css.map",
@@ -61,6 +61,6 @@
   },
   "entrypoints": [
     "static/css/main.e7e3b836.css",
-    "static/js/main.83633b66.js"
+    "static/js/main.15c49340.js"
   ]
 }
